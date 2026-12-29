@@ -1,0 +1,15 @@
+{
+  "name": "한글 디펜스",
+  "short_name": "한글 디펜스",
+  "lang": "ko",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#24483c",
+  "theme_color": "#4a2c18",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
